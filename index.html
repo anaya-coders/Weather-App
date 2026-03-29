@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1 class="app-title">Weather App</h1>
+    <p class="app-subtitle">Search any city to get live weather details</p>
+
+    <div class="search">
+      <input type="text" placeholder="Enter city name" spellcheck="false" />
+      <button type="button">
+        <img src="images/search.png" alt="Search" />
+      </button>
+    </div>
+
+    <p class="error-message"></p>
+
+    <div class="weather hidden">
+      <img src="images/default.png" alt="Weather icon" class="weather-icon" />
+
+      <h1 class="temp">--°C</h1>
+      <h2 class="city">Search for a city</h2>
+      <p class="country-date">--</p>
+
+      <div class="details">
+        <div class="col">
+          <img src="images/humidity.png" alt="Humidity icon" />
+          <div>
+            <p class="humidity">--%</p>
+            <p>Humidity</p>
+          </div>
+        </div>
+
+        <div class="col">
+          <img src="images/windy.png" alt="Wind speed icon" />
+          <div>
+            <p class="wind">-- km/h</p>
+            <p>Wind Speed</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="extra-details">
+        <div class="extra-box">
+          <p class="label">Feels Like</p>
+          <p class="feels-like">--°C</p>
+        </div>
+
+        <div class="extra-box">
+          <p class="label">Condition</p>
+          <p class="condition">--</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
